@@ -19,21 +19,21 @@ Description of feature
 Collectathon
 - Macguffin scattered
 - Micro level design
--- Ending Tied to mini objective
--- One main objective that requires min collectibles
--- smaller objectives scattered around which requires the same collectibles
+- Ending Tied to mini objective
+- One main objective that requires min collectibles
+- smaller objectives scattered around which requires the same collectibles
 (Connecting highway + Speed limits)?
 
 # World Design
 ## Level
 ## Enemies/Obstacles
-
-Villain: le bowser (Set us up the bomb) (race for macguffin)
+- Villain: le bowser (Set us up the bomb) (race for macguffin)
 
 # Art Direction
 ## Theme
+- Modern Elements + Fantasy
 ## Setting
-Wizard City (Modern Elements + Fantasy)
+- Wizard City 
 
 # Narrative
 ## Backstory
