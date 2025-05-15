@@ -28,6 +28,7 @@ Collectathon
 ## Level
 ## Enemies/Obstacles
 - Villain: le bowser (Set us up the bomb) (race for macguffin)
+- Art idea - (temp) Peppa the pig with swag
 
 # Art Direction
 ## Theme
