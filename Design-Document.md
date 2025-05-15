@@ -3,6 +3,7 @@
 Description of the game.
 
 # Movement
+This is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game.
 ## Running
 Description of feature
 ## Jumping
