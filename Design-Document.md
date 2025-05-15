@@ -16,14 +16,24 @@ Description of feature
 ## Missions
 ### Fetch Quest
 ### Time Trials
+Collectathon
+- Macguffin scattered
+- Micro level design
+-- Ending Tied to mini objective
+-- One main objective that requires min collectibles
+-- smaller objectives scattered around which requires the same collectibles
+(Connecting highway + Speed limits)?
 
 # World Design
 ## Level
 ## Enemies/Obstacles
 
+Villain: le bowser (Set us up the bomb) (race for macguffin)
+
 # Art Direction
 ## Theme
 ## Setting
+Wizard City (Modern Elements + Fantasy)
 
 # Narrative
 ## Backstory
