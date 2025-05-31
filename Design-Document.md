@@ -208,8 +208,10 @@ Blocking > Tweens > Polish
 
 ### V2 Primary Blocking + Run State Tweens
 **Final Commands**
-1. Slide
-2. Dash
+1. Slide-Ground
+2. Slide-Air (Dive)
+3. Dash-Ground
+4. Dash-Air
 
 **Primary Maneuvers**
 1. Long Jump
@@ -228,8 +230,45 @@ completed in tandem with animations as added? part of Tween stage?
 
 > Code: color change, though any gradients must be part of the art
 
-### Vx -> y
-All Commands > All Interactions > Any Easter Eggs (Taunt, unique townsfolk, etc.)
+### V4 Quest + All Commands
+**Quest**
+1. Mona is curious about a quest-giving townsfolk
+2. Mona thumbs up(?): she's on it
+3. Mona completes the quest (huzzah!)
+
+**Actions** in priority order:
+1. Tumble
+2. Dive
+3. Vault
+4. AbruptStop (such as running into wall)
+5. Come2Stop (such as holding Slide too long)
+6. Grab->ThrowSmallerObject
+7. Grab->SwingOffLargerObject
+> Future Version Stretch: Variations for Terrain, such as running up steep hills or sliding down chutes
+
+### Vn
+All Commands > All Interactions > Quest Polish and Variations > Any Easter Eggs (Taunt, unique townsfolk, etc.)
+
+Quest Variation Ideas
+
+**Receive Quest**
+1. Wave hi
+2. Look closely and curiously
+3. Leans with an ear out from under her hair
+4. Ponders for inner thought bubble
+
+**Start Quest**
+1. Thumbs up to towny
+2. Holds face in happy hands
+3. Look of surprise and understanding
+4. Eureka! finger snap
+
+**Complete Quest**
+1. Two thumbs up + nod
+2. Hugs herself on her tiptoes
+3. Fulfilled and warm lean/curtsy
+4. Hyped Jump + Spin
+
 
 Blocking > Tweens > Polish
 
