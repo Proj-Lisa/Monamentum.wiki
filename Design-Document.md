@@ -48,7 +48,6 @@ Stretch goal: remap controls via Start or Pause menu
 ### Jumping
 **Default**: Mona's initial jump is fast and responsive, but not high on its own. Mona must combine and time elements to get verticality.
 * Hangtime: The greater her speed, the longer Mona stays at the max height of her jump
-* Sweetspot Follow-Up: If Mona jumps upon landing from a jump, her second jump has a greater max height
 
 **Input Combos**: Slide and Dash affect Jump.
 * Long: [Dash] + [Jump] = Mona jumps with much greater horizontal distance
@@ -176,12 +175,60 @@ Launch Intro Cutscene -> Main Menu
 
 > Difficulty?: Easier = bigger sweetspots but smaller speed boosts
 
-## Level
-## Enemies/Obstacles
+## Levels
+
+Fairy Glade (start)
+Victorian Historic District
+Business Mall
+Wizard Tower (crazy geezer on the block)
+
+###Repeatable Scenes (for modular level design)
+**Coffee Shop**
+* Fetch: coffee beans (or other food)
+* Where: earth, plants (horizontal navigation)
+* Level Effect: waiting line retracts, such as to reveal stairs
+
+**Library** (or other Government building)
+* Fetch: overdue books/fees/votes
+* Where: townsfolk, house windows (vertical navigation, such as wall jumps)
+* Level Effect: ++speed boosts (town cheering/orbs)
+
+**Energy Station**
+* Fetch: Super Orbs
+* Where: floating high (jump puzzles)
+* Level Effect: turns on railcar, electrifies wires for boost, anything powered (also slightly higher orbs)
+
+**Cat Lover**
+* Fetch: Cats (grab puzzles)
+* Where: in high places like trees and roofs
+* Level Effect: person moves off a switch, from in front of a door, unblocks some interactable
+
+**Cleaners**
+* Fetch: Trash (slide puzzles)
+* Where: in low places, such as underneath obstacles
+* Level Effect: ++speed boosts around (physical)
+
+## Enemies
 - Villain: le bowser (Set us up the bomb) (race for macguffin)
 - Art idea - (temp) Peppa the pig with swag
 
+## Objects
+**Obstacles**
+* Vines: slide under
+* Cars: jump over
+* Wind: dash through
+
+**Boosts**
+* Fairy Wind sparkles: catch in air
+* Electric sparks on wires: slide on
+* Flagpole: dash to swing up and off
+* Trampoline: Jump on (timed sweetspot or deadspot)
+
 # Art Direction
+
+**Specs**
+Base Sprite Dimensions: 32px square
+Mona: 64px tall
 
 ## Theme
 - Modern Elements + Fantasy
@@ -232,22 +279,27 @@ completed in tandem with animations as added? part of Tween stage?
 
 ### V4 Quest + All Commands
 **Quest**
-1. Mona is curious about a quest-giving townsfolk
-2. Mona thumbs up(?): she's on it
-3. Mona completes the quest (huzzah!)
+1. Mona waves to a quest-giving townsfolk
+2. Mona spins into a running stance with a grin: she's on it
+3. Mona dance-jumps with a big smile upon completing the quest (huzzah!)
+
+* Camera punches in to show her in higher-rez for greater satisfaction and engagement?!
+
+(see Quest Variation Ideas)
 
 **Actions** in priority order:
 1. Tumble
 2. Dive
 3. Vault
-4. AbruptStop (such as running into wall)
-5. Come2Stop (such as holding Slide too long)
-6. Grab->ThrowSmallerObject
-7. Grab->SwingOffLargerObject
+4. Grab->ThrowSmallerObject (forward somersault/ballerina spin)
+5. Grab->SwingOffLargerObject (backward ...sault(?)/flying)
+6. AbruptStop (such as running into wall)
+7. Come2Stop (such as holding Slide too long)
+8. Hangtime: like a dolphin jumping out of water, graceful, a fairy glide before falling
 > Future Version Stretch: Variations for Terrain, such as running up steep hills or sliding down chutes
 
 ### Vn
-All Commands > All Interactions > Quest Polish and Variations > Any Easter Eggs (Taunt, unique townsfolk, etc.)
+All Commands > All Interactions > Quest Polish and Variations > Transitional Frames (+code) > Any Easter Eggs (Taunt, unique townsfolk, etc.)
 
 Quest Variation Ideas
 
