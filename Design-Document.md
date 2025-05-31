@@ -33,11 +33,11 @@ Stretch goal: remap controls via Start or Pause menu
 * From rest and changing direction: Quick
 * Increasing speed: Slow
 * Max Speed: Mona constantly accelerates towards a normal max, but has no limit. After surpassing her limit with boosts, she slows down to her unaided max speed.
+* Release Input: Mona should slow down, not stop moving
 
 **Terrain changes**: Mona gains speed going down, but needs help getting over higher obstacles.
 * Declines: Mona gains speed running downhill
 * Ramps: Mona loses speed running uphill. Completing objectives will help line up speed boosts to advance (see Game Loop)
-
 
 **Falling**: Mona cannot fly, so she still has limited options in the air.
 * Fall damage: None
@@ -219,9 +219,11 @@ Wizard Tower (crazy geezer on the block)
 * Wind: dash through
 
 **Boosts**
-* Fairy Wind sparkles: catch in air
+* Fairy Sparkles: default boost aesthetic
+* Wind Slips: prolongs hangtime in the air / greater aerial control in given direction
 * Electric sparks on wires: slide on
 * Flagpole: dash to swing up and off
+* Mushroom Spring: dash upon abrupt stop to quickly reverse direction at same speed (negate same directional input for a few frames)
 * Trampoline: Jump on (timed sweetspot or deadspot)
 
 # Art Direction
@@ -325,9 +327,11 @@ Quest Variation Ideas
 Blocking > Tweens > Polish
 
 ## Narrative
-Overview
+In this modern wizard city, fairies and other spiritual beings help wizards build up the town.
 
 ### Backstory Leading up to Game Start
+
+Though a fairy, Mona is not assigned to anyone. But she yearns to help, so she makes busy helping around her neighborhood.
 
 ### Key Characters
 1. Mona
@@ -348,6 +352,22 @@ Aim for Launch Intro and Region 1 Complete for demo to signify the beginning and
 1. Launch Intro: In our world setting, here's our protagonist: Title drop.
 2. Region 1 Start: Welcome to the neighborhood. Let's go!
 3. Region 1 Complete: Yeah! Score tallies as Mona runs down the street. On to the next block.
+
+###Endings
+**Base Game**: Mona tries to complete levels before McMurphy can mess them up.
+* 0% Bad Ending: McMurphy ruins everything, and the neighborhood falls into chaos. McMurphy's sad: he didn't mean to!
+* Good Ending: Mona keeps McMurphy out of serious trouble. Her town does not feel much better off though, and McMurphy seems encouraged to keep going.
+* 100% Better Ending: Mona gets assigned to McMurphy as his spirit > Credits Roll > Unlock Spirit Run
+
+> no way our demo includes these states
+
+**Spirit Run**: Mona helps McMurphy, so he does not mess anything up.
+* 0% Bad Ending
+* Good Ending
+* 100% Best Ending: McMurphy saves the day thanks to his trusty fairy, Mona. Teamwork victory screen. > Credits Roll > Unlock Free Run
+
+**Free Run**: All levels are connected without McMurphy timing out levels.
+> some version of this should exist earlier, for Practice
 
 ## Engine
 ### Godot
