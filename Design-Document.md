@@ -125,6 +125,7 @@ speed challenge
 * Respawn
 * Quantity
 * Help Score
+
 **Reward**: depends on the region
 * May need orbs to spawn in a certain order, regardless of which mission Mona completes first, in order to access certain areas
 * Orbs may be relevant to the mission, such as spawning around challenges near the helped townsperson only
