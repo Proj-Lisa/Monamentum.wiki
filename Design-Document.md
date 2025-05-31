@@ -11,11 +11,22 @@ Movement is the main heart of the game. Giving the player a freedom of movement 
 ### Controls
 * Move Left: A / LEFT
 * Move Right: D / RIGHT
-* Jump: W / SPACE
+* Jump: SPACE
 * Slide: S / DOWN
->  While not moving, Mona instead looks down (eg, camera pans down)
-* Dash: SHIFT
->  While not moving, Mona instead looks up (eg, camera pans up) (while holding; tap for taunt...?)
+>  While Idle, hold for Mona to instead look down (eg, camera pans down)
+* Dash: W / UP
+>  While Idle, hold for Mona to instead look up (eg, camera pans up)
+>> Tap for taunt...?!
+
+**Settings**
+
+Stretch goal: remap controls via Start or Pause menu
+* WASD / Arrows
+> Extra Stretch: Camera controls are the other pair
+* Swap Jump and Dash
+* Remove Camera controls for ASWD and Arrows active at once
+> Default Setting
+>> Code: Disable paired key while pressed to prevent input bugs
 
 ### Running
 **Acceleration**: Mona is swift and responsive but needs help getting to max speed
@@ -152,16 +163,45 @@ What happens to McMurphy?
 Ending tied to completed objectives (a la Metroid)
 
 # World Design
+
+## Game States
+Mona completes levels within a region, divided by cutscenes with score tallies to track progress and advance the narrative.
+Launch Intro Cutscene -> Main Menu
+
+### Main Menu
+**Start**: begin a new game
+
+**Settings**: change controls
+> later Save States would mandate additional file options here
+
+> Difficulty?: Easier = bigger sweetspots but smaller speed boosts
+
 ## Level
 ## Enemies/Obstacles
 - Villain: le bowser (Set us up the bomb) (race for macguffin)
 - Art idea - (temp) Peppa the pig with swag
 
 # Art Direction
+
 ## Theme
 - Modern Elements + Fantasy
+
 ## Setting
-- Wizard City 
+- Wizard City
+
+## Mona States
+Moving Mona is our key hook, so the animations should reinforce speed and fluidity, reward combinations in different settings.
+> this section includes player controls, not cutscenes
+
+### V1 Basics blocked out
+
+### V2 All Commands blocked out + Idle Polish
+
+### V3 Unique Interactions + non-Idle Basic Polish
+
+### V4 All Commands polished
+
+### V5 All Polish + Easter Egg animations
 
 ## Narrative
 Overview
@@ -169,18 +209,25 @@ Overview
 ### Backstory Leading up to Game Start
 
 ### Key Characters
-Mona
-McMurphy
+1. Mona
+2. McMurphy
 
 ### Minor Characters
-Mona's GranPappy
+1. Mona's GranPappy
 
 ### Quest Givers
-Shop owner
+1. Shop owner
 
 ### Townsfolk
-Crowds who cheer
+1. Crowds who cheer
 
-# Engine
-## Godot
+### Cutscenes
+For demo purposes, these sequences can be single frames to signify game state changes.
+Aim for Launch Intro and Region 1 Complete for demo to signify the beginning and end, at least.
+1. Launch Intro: In our world setting, here's our protagonist: Title drop.
+2. Region 1 Start: Welcome to the neighborhood. Let's go!
+3. Region 1 Complete: Yeah! Score tallies as Mona runs down the street. On to the next block.
+
+## Engine
+### Godot
 (Elaborate more about godot and how to set it up! - Sarthak)
