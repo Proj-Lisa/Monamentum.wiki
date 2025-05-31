@@ -18,6 +18,7 @@ Falling: no fall damage
 Orbs: collecting increases speed (see Game Loop)
 Future Milestone Concepts: greater animation variety, such as VFX for absorbing orbs
 > Keyboard Input: A/D and LEFT/RIGHT
+
 > Controller Input: Left Stick
 
 ### Jumping
