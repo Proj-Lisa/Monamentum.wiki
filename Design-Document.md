@@ -133,18 +133,22 @@ speed challenge
 
 ### Advance
 Level changes
+* Physically cannot leave an area without completing a mission
 Combinations
-1 mission per region required to progress, but more make it easier and raise score
-Reward: clear advantage start and score bonus for all
+* Best result possible only with all missions completed
+Reward
+* clearly advantageous start for next level
+* score bonus
 
 ### Endgame
 Mona runs around each block. When she advances, she moves to a new region. Eventually, she runs around her whole neighborhood.
-Connecting highway
+* Connecting highway
+
 Ending tied to completed objectives (a la Metroid)
 
 What happens to McMurphy?
-Each puzzle:
-Each level:
+* Each puzzle:
+* Each level:
 
 
 # World Design
