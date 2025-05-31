@@ -189,19 +189,49 @@ Launch Intro Cutscene -> Main Menu
 ## Setting
 - Wizard City
 
+### Parallax World VFX
+Extreme Background: single image
+Background VFX: glowing lanterns, fireflies, etc.
+Foreground leaves, lampposts, fairies flying
+
 ## Mona States
 Moving Mona is our key hook, so the animations should reinforce speed and fluidity, reward combinations in different settings.
 > this section includes player controls, not cutscenes
 
-### V1 Basics blocked out
+Blocking > Tweens > Polish
 
-### V2 All Commands blocked out + Idle Polish
+### V1 Basic Blocking
+1. Idle
+2. Run
+3. Jump
+4. Fall
 
-### V3 Unique Interactions + non-Idle Basic Polish
+### V2 Primary Blocking + Run State Tweens
+**Final Commands**
+1. Slide
+2. Dash
 
-### V4 All Commands polished
+**Primary Maneuvers**
+1. Long Jump
+2. High Jump
+3. Wall Jump
 
-### V5 All Polish + Easter Egg animations
+**Run Polish**
+1. Start Running
+2. Run Faster
+3. Top Speed
+4. Exceeding Top Speed
+
+### V3 Hair!
+completed in tandem with animations as added? part of Tween stage?
+> Code: opposite Velocity
+
+> Code: color change, though any gradients must be part of the art
+
+### Vx -> y
+All Commands > All Interactions > Any Easter Eggs (Taunt, unique townsfolk, etc.)
+
+Blocking > Tweens > Polish
 
 ## Narrative
 Overview
