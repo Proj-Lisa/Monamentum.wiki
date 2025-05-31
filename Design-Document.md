@@ -136,6 +136,7 @@ Level changes
 * Physically cannot leave an area without completing a mission
 Combinations
 * Best result possible only with all missions completed
+
 Reward
 * clearly advantageous start for next level
 * score bonus
@@ -144,12 +145,11 @@ Reward
 Mona runs around each block. When she advances, she moves to a new region. Eventually, she runs around her whole neighborhood.
 * Connecting highway
 
-Ending tied to completed objectives (a la Metroid)
-
 What happens to McMurphy?
 * Each puzzle:
 * Each level:
 
+Ending tied to completed objectives (a la Metroid)
 
 # World Design
 ## Level
