@@ -68,9 +68,8 @@ Movement is the main heart of the game. Giving the player a freedom of movement 
 (does not auto-tumble)
 
 **Contextual Inputs**
-* Grab: passing by certain environment objects
-* Attack: if into grounded targets
-* Dodge: if when hit by a high attack
+* Grab: passing by certain environment objects (such as swinging off a pole)
+* Attack: if into targets at speed
 
 > While Sliding, Mona cannot Dash
 
@@ -78,9 +77,8 @@ Movement is the main heart of the game. Giving the player a freedom of movement 
 Air:
 
 **Contextual Inputs**
-* Grab: passing by certain person objects
-* Attack: if into aerial targets
-* Dodge: if when hit by a grounded attack
+* Vault: passing over environment edges/objects (such as boosting over an edge, like a sweetspot tumble)
+* Dodge: if right when hit by an attack
 
 > While Dashing, Mona cannot Slide
 
@@ -160,8 +158,10 @@ Each level:
 ## Setting
 - Wizard City 
 
-# Narrative
-## Backstory
+## Narrative
+Overview
+
+### Backstory Leading up to Game Start
 
 ### Key Characters
 Mona
