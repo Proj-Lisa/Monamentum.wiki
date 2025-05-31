@@ -71,6 +71,8 @@ Movement is the main heart of the game. Giving the player a freedom of movement 
 * Attack: if into grounded targets
 * Dodge: if when hit by a high attack
 
+> While Sliding, Mona cannot Dash
+
 ### Dash
 Air:
 
@@ -79,18 +81,35 @@ Air:
 * Attack: if into aerial targets
 * Dodge: if when hit by a grounded attack
 
+> While Dashing, Mona cannot Slide
+
 # Game Loop
+Explore > Get Faster > Advance
+
 ## Missions
+Levels wrap so Mona can free run
+To advance, Mona finds quest givers who spawn MacGuffins
+Collect MacGuffins to complete missions
+Complete missions to spawn boost orbs and change level layouts
+Completing a minimum amount of missions means enough orbs and level changes provide Mona enough speed to leave the level and advance
+> example: Mona goes to crowded coffee shop -> Collect 3 coffee ingredients -> line goes down, no longer blocks stairs -> Mona can access a different floor, but still needs to complete another mission to spawn boost orbs there
+
 ### Fetch Quest
+
 ### Time Trials
-Collectathon
+faster than McMurphy
+
+### Collectathon
 - Macguffin scattered
 - Micro level design
 - Ending Tied to mini objective
 - One main objective that requires min collectibles
 - smaller objectives scattered around which requires the same collectibles
 (Connecting highway + Speed limits)?
-Orbs: collecting increases speed
+
+Orbs: collection increases speed; they respawn
+
+
 
 # World Design
 ## Level
