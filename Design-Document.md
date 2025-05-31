@@ -57,9 +57,10 @@ Movement is the main heart of the game. Giving the player a freedom of movement 
 ### Slide
 **Maximize speed increase down declines**: Primary use is to increase speed, when used on declines.
 * If used up a ramp, speed decreases quickly to a standstill.
+* Tumble (see Falling)
 
 **Sweetspot Ramp Drop**: If Mona times a slide at the end of a ramp, she swings down with a speed boost (see Sweetspot Ramp Jump)
-* Early: slows down the most and turns trajectory down,
+* Early: slows down the most and turns trajectory down
 * Perfect: fastest with a down-and-forward angle
 * Late: minimal effect
 
@@ -83,23 +84,36 @@ Air:
 
 > While Dashing, Mona cannot Slide
 
+### Camera
+auto-adjusts, pulls out and leads with more speed
+action enhancer
+
 # Game Loop
 Explore > Get Faster > Advance
 
 ## Missions
-Levels wrap so Mona can free run
-To advance, Mona finds quest givers who spawn MacGuffins
-Collect MacGuffins to complete missions
-Complete missions to spawn boost orbs and change level layouts
-Completing a minimum amount of missions means enough orbs and level changes provide Mona enough speed to leave the level and advance
+Levels wrap so Mona can free run. When the player wants to advance, Mona finds quest-giving townsfolk.
+Missions come in two varieties: (1) fetch and (2) time trial. Mona also competes against the clock against McMurphy, who eventually bumbles his way into trouble after a generous amount of time has passed.
+Semi-open world, micro level design.
+
+### Outline
+* Mona talks to townsfolk to spawn MacGuffins (whatever quest items they need)
+* Collect MacGuffins to complete missions
+* Complete missions to spawn boost orbs and change level layouts
+* Completing a minimum amount of missions means enough orbs and level changes provide Mona enough speed to leave the level and advance
 > example: Mona goes to crowded coffee shop -> Collect 3 coffee ingredients -> line goes down, no longer blocks stairs -> Mona can access a different floor, but still needs to complete another mission to spawn boost orbs there
 
 ### Fetch Quest
+MacGuffins scattered
+level platforming challenge
+micro level design
 
 ### Time Trials
 faster than McMurphy
+deliver da pizza
+speed challenge
 
-### Collectathon
+### Compete with McMurphy
 - Macguffin scattered
 - Micro level design
 - Ending Tied to mini objective
@@ -107,8 +121,31 @@ faster than McMurphy
 - smaller objectives scattered around which requires the same collectibles
 (Connecting highway + Speed limits)?
 
-Orbs: collection increases speed; they respawn
+### Get Faster
+**Orbs**: collection increases speed
+* Positioning
+* Respawn
+* Quantity
+* Help Score
+**Reward**: depends on the region
+* May need orbs to spawn in a certain order, regardless of which mission Mona completes first, in order to access certain areas
+* Orbs may be relevant to the mission, such as spawning around challenges near the helped townsperson only
+* Or easier levels may just spawn all in the same places, but stacking missions stacks their density for greater speed gains everywhere
 
+### Advance
+Level changes
+Combinations
+1 mission per region required to progress, but more make it easier and raise score
+Reward: clear advantage start and score bonus for all
+
+### Endgame
+Mona runs around each block. When she advances, she moves to a new region. Eventually, she runs around her whole neighborhood.
+Connecting highway
+Ending tied to completed objectives (a la Metroid)
+
+What happens to McMurphy?
+Each puzzle:
+Each level:
 
 
 # World Design
@@ -125,6 +162,19 @@ Orbs: collection increases speed; they respawn
 
 # Narrative
 ## Backstory
+
+### Key Characters
+Mona
+McMurphy
+
+### Minor Characters
+Mona's GranPappy
+
+### Quest Givers
+Shop owner
+
+### Townsfolk
+Crowds who cheer
 
 # Engine
 ## Godot
