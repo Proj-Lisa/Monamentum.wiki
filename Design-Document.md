@@ -6,20 +6,35 @@ In the 2D platformer Monamentum, players enjoy the flexibility of movement and n
 
 ## Mechanix
 
-Movement is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game.
+Movement is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game. Controls:
+> Move Left: A / LEFT
+
+> Move Right: D / RIGHT
+
+> Jump: W / SPACE
+
+> Slide: S / DOWN
+
+> Dash: SHIFT
 
 ### Running
 **Acceleration**: Mona is swift and responsive but needs help getting to max speed
 * From rest and changing direction: Quick
 * Increasing speed: Slow
-* Aerial control: Minimal, but can Air-Dash (see Dash)
-Ramps and Inclines: 
-Falling: no fall damage
+* Max Speed: Mona constantly accelerates towards a normal max, but has no limit. After surpassing her limit with boosts, she slows down to her unaided max speed.
+
+**Terrain changes**: Mona gains speed going down, but needs help getting over higher obstacles.
+* Declines: Mona gains speed running downhill
+* Ramps: Mona loses speed running uphill. Completing objectives will help line up speed boosts to advance (see Game Loop)
+* Sweetspot Jumps: If Mona jumps at the end of a ramp, she gains a boost (default: ramp angle)(high: straight up)(long: straight out).
+
+**Falling**: Mona cannot fly, so she still has limited options in the air.
+* Fall damage: None
+* Aerial control: Minimal
+* Fall speed: Fast
+
 Orbs: collecting increases speed (see Game Loop)
 Future Milestone Concepts: greater animation variety, such as VFX for absorbing orbs
-> Keyboard Input: A/D and LEFT/RIGHT
-
-> Controller Input: Left Stick
 
 ### Jumping
 Long
