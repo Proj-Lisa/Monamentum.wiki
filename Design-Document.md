@@ -35,12 +35,16 @@ Controls:
 * Tumble: If Mona Slides upon landing, she conserves some speed (more from greater heights)
 
 ### Jumping
-**Triple**: greater hangtime
-* Hangtime: The greater her speed, the 
-Long
-High
-Wall
-Future Milestone Ideas: Double Jump
+**Default**: Mona's initial jump is fast and responsive, but not high on its own. Mona must combine and time elements to get verticality.
+* Hangtime: The greater her speed, the longer Mona stays at the max height of her jump
+* Sweetspot Follow-Up: If Mona jumps upon landing from a jump, her second jump has a greater max height
+**Long**: [Dash] + [Jump] = Mona jumps with much greater horizontal distance
+**High**: [Slide] + [Jump] = Mona jumps with much greater vertical height
+**Wall**: If Mona Sweetspot Jumps on a wall, she reverses direction and gains a reduced distance jump
+* Long-Wall Jump: greater horizontal distance than a normal Wall Jump
+> States: (1) Mona slips slowly down the wall while sliding. (2) If Mona does not jump, she slips faster before (3) falling off.
+* High-Wall Jump: greater vertical distance than a normal Wall Jump
+> States: (1) Mona does not slip hanging to the wall. However, Mona (1) quickly loses height in her jump (reduced to none) and (2) falls off soon.
 
 ### Slide
 Description of feature
