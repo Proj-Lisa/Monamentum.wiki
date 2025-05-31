@@ -32,12 +32,11 @@ Controls:
 * Fall damage: None
 * Aerial control: Minimal
 * Fall speed: Fast
-* Tumble: If Mona Slides upon landing
-
-Orbs: collecting increases speed (see Game Loop)
-Future Milestone Concepts: greater animation variety, such as VFX for absorbing orbs
+* Tumble: If Mona Slides upon landing, she conserves some speed (more from greater heights)
 
 ### Jumping
+**Triple**: greater hangtime
+* Hangtime: The greater her speed, the 
 Long
 High
 Wall
@@ -46,11 +45,13 @@ Future Milestone Ideas: Double Jump
 ### Slide
 Description of feature
 Contextual Grab:
-Contextual Attack: 
+Contextual Attack:
+Contextual Dodge:
 
 ## Dash
 Air:
 Contextual Attack:
+Contextual Dodge:
 
 # Game Loop
 ## Missions
@@ -63,6 +64,7 @@ Collectathon
 - One main objective that requires min collectibles
 - smaller objectives scattered around which requires the same collectibles
 (Connecting highway + Speed limits)?
+Orbs: collecting increases speed
 
 # World Design
 ## Level
