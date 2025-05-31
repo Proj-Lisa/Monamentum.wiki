@@ -6,16 +6,16 @@ In the 2D platformer Monamentum, players enjoy the flexibility of movement and n
 
 ## Mechanix
 
-Movement is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game. Controls:
-> Move Left: A / LEFT
+Movement is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game.
 
-> Move Right: D / RIGHT
-
-> Jump: W / SPACE
-
-> Slide: S / DOWN
-
-> Dash: SHIFT
+Controls:
+* Move Left: A / LEFT
+* Move Right: D / RIGHT
+* Jump: W / SPACE
+* Slide: S / DOWN
+* * While not moving, Mona instead looks down (eg, camera pans down)
+* Dash: SHIFT
+* * While not moving, Mona instead looks up (eg, camera pans up) (while holding; tap for taunt...?)
 
 ### Running
 **Acceleration**: Mona is swift and responsive but needs help getting to max speed
@@ -32,6 +32,7 @@ Movement is the main heart of the game. Giving the player a freedom of movement 
 * Fall damage: None
 * Aerial control: Minimal
 * Fall speed: Fast
+* Tumble: If Mona Slides upon landing
 
 Orbs: collecting increases speed (see Game Loop)
 Future Milestone Concepts: greater animation variety, such as VFX for absorbing orbs
