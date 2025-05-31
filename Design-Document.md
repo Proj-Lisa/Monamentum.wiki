@@ -1,8 +1,12 @@
 # Monamentum
 
-Description of the game.
+In the 2D platformer Monamentum, players enjoy the flexibility of movement and nuanced velocity of the fairy heroine Mona. A friendly, neighborhood heroine, young Mona makes rounds in her modern fantasy city to keep McVillain out of trouble. Chief inspirations:
+* Metroid
+* Sonic
 
-# Movement
+## Mechanix
+
+### Movement
 This is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game.
 ## Running
 Description of feature
