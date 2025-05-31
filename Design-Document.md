@@ -8,17 +8,32 @@ In the 2D platformer Monamentum, players enjoy the flexibility of movement and n
 
 Movement is the main heart of the game. Giving the player a freedom of movement with a low skill floor, but high skill ceiling be the source of engagement of the game.
 
-## Running
-Description of feature
-## Jumping
-Description of feature
-### Running Jump
-Description of feature
+### Running
+**Acceleration**: Mona is swift and responsive but needs help getting to max speed
+* From rest and changing direction: Quick
+* Increasing speed: Slow
+* Aerial control: Minimal, but can Air-Dash (see Dash)
+Ramps and Inclines: 
+Falling: no fall damage
+Orbs: collecting increases speed (see Game Loop)
+Future Milestone Concepts: greater animation variety, such as VFX for absorbing orbs
+> Keyboard Input: A/D and LEFT/RIGHT
+> Controller Input: Left Stick
 
-Actions
-## Dash/Attack
+### Jumping
+Long
+High
+Wall
+Future Milestone Ideas: Double Jump
 
-Grab
+### Slide
+Description of feature
+Contextual Grab:
+Contextual Attack: 
+
+## Dash
+Air:
+Contextual Attack:
 
 # Game Loop
 ## Missions
