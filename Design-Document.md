@@ -13,9 +13,9 @@ Controls:
 * Move Right: D / RIGHT
 * Jump: W / SPACE
 * Slide: S / DOWN
- *  While not moving, Mona instead looks down (eg, camera pans down)
+>  While not moving, Mona instead looks down (eg, camera pans down)
 * Dash: SHIFT
- *  While not moving, Mona instead looks up (eg, camera pans up) (while holding; tap for taunt...?)
+>  While not moving, Mona instead looks up (eg, camera pans up) (while holding; tap for taunt...?)
 
 ### Running
 **Acceleration**: Mona is swift and responsive but needs help getting to max speed
